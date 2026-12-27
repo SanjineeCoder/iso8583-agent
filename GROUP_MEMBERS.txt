@@ -1,0 +1,7 @@
+Course: Agentic AI, FAST-NUCES Karachi
+Project: An Autonomous, Self-Learning Agent for Diagnosing and Resolving Failed ISO 8583 Payment Transactions
+Instructor: Dr. Jawwad Ahmed Shamsi
+
+Group members
+  1. Usama Yousuf Khan (25K-7633): prepared the project proposal.
+  2. Sanjinee (25K-7627): everything after the proposal: system design and code, evaluation, tests, demos, notebook, report and presentation.
