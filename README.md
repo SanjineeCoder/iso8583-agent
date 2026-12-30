@@ -16,6 +16,10 @@ Run from the project root (standard library only):
 
 ## Modules (build order follows the proposal's 4-week plan)
 
+
+**Governed Agent Live dashboard:** [GitHub Pages URL](https://sanjineecoder.github.io/iso8583-agent-governance/) 
+** Governed Agent Repo:** [Governed Agent](https://github.com/SanjineeCoder/iso8583-agent-governance/)
+
 | module | role | shared with simulator? |
 |---|---|---|
 | `protocol.py` | wire format: field specs (incl. min/max length), character classes | yes (it is "the standard") |
