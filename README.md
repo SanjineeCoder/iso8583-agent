@@ -1,6 +1,12 @@
 # ISO 8583 failed-transaction diagnosis agent (core Python, no LLM)
 
-> **Start with [`AGENTS.md`](AGENTS.md)** (what this is, how to run and verify it) and [`PROGRESS.md`](PROGRESS.md)
+
+**Governed Agent Live dashboard:** [GitHub Pages URL](https://sanjineecoder.github.io/iso8583-agent-governance/) 
+
+
+**Governed Agent Live Repo:** [Governed Agent](https://github.com/SanjineeCoder/iso8583-agent-governance/)
+
+> **Start with [`AGENTS.md`](3_Code/iso8583_agent/AGENTS.md)** (what this is, how to run and verify it) and [`PROGRESS.md`](3_Code/iso8583_agent/PROGRESS.md)
 > (where we are). This README holds the longer explanations.
 
 Run from the project root (standard library only):
@@ -15,10 +21,6 @@ Run from the project root (standard library only):
     python tests/automut.py --summary log1.jsonl log2.jsonl ...
 
 ## Modules (build order follows the proposal's 4-week plan)
-
-
-**Governed Agent Live dashboard:** [GitHub Pages URL](https://sanjineecoder.github.io/iso8583-agent-governance/) 
-** Governed Agent Repo:** [Governed Agent](https://github.com/SanjineeCoder/iso8583-agent-governance/)
 
 | module | role | shared with simulator? |
 |---|---|---|
